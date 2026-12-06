@@ -32,10 +32,10 @@ outside wires solder to six labelled pads (J3–J8). Works for Option A and Opti
 
 | Folder | What it is |
 |---|---|
-| `PCB/GMX-BC250-Wake-Board_Rev1.1/` | **Newest.** 70.5 × 43 mm board with 4 × M3 mounting holes, plus the 3D-printed **Wake Board Shell Rev 1** (Base, Button, 4 lids: GMX-Mods, Bazzite, BC-250, Blank) and its print/assembly guide |
-| `PCB/GMX-BC250-Wake-Board_Rev1.0/` | Previous: 58 × 43 mm board, no mounting holes (does not fit the shell) |
+| `PCB/GMX-BC250-Wake-Board_Rev1.2/` | **Newest.** Same as Rev 1.1 but the GMX logo on the bottom silkscreen is the right way up (it was upside down on Rev 1.1). Includes the 3D-printed **Wake Board Shell Rev 1** (Base, Button, 4 lids) and its guide |
+| `PCB/GMX-BC250-Wake-Board_Rev1.1/` | Previous: logo upside down on the bottom; otherwise identical (fits the same shell) |
 
-Inside each PCB folder: `Gerbers/`, `BOM/`, `JLC_BOM/`, `CPL/`, `ibom/`, `Renders/`, `Docs/` (wiring diagrams, reports, shell guide), `Firmware/`, `Source/`; Rev 1.1 also has `STL/` and `STEP/` for the shell.
+Inside each PCB folder: `Gerbers/`, `BOM/`, `JLC_BOM/`, `CPL/`, `ibom/`, `Renders/`, `Docs/` (wiring diagrams, reports, shell guide), `Firmware/`, `Source/`; both also have `STL/` and `STEP/` for the shell.
 
 > The PCB and the shell have **not been ordered, printed or tested yet**.
 
