@@ -18,9 +18,9 @@ def run(*a):
 PARTS = {  # ref: (value, manufacturer, mpn, lcsc, assembly, note)
  "Q1": ("BSS138LT1G", "onsemi", "BSS138LT1G", "C82045", "SMT", "Presses the BC-250 power button"),
  "Q2": ("BSS138LT1G", "onsemi", "BSS138LT1G", "C82045", "SMT", "Option B only: switches the PSU on (PS_ON)"),
- "R1": ("10k", "YAGEO", "RC0603FR-0710KL", "C98220", "SMT", "Q1 gate pull-down"),
- "R2": ("10k", "YAGEO", "RC0603FR-0710KL", "C98220", "SMT", "Option B only: Q2 gate pull-down"),
- "R3": ("1k", "YAGEO", "RC0603FR-071KL", "C22548", "SMT", "Protects the Pico input (PC ON)"),
+ "R1": ("10k", "UNI-ROYAL", "0603WAF1002T5E", "C25804", "SMT", "Q1 gate pull-down. JLC Basic. Alt: YAGEO RC0603FR-0710KL C98220"),
+ "R2": ("10k", "UNI-ROYAL", "0603WAF1002T5E", "C25804", "SMT", "Option B only: Q2 gate pull-down. JLC Basic. Alt: YAGEO RC0603FR-0710KL C98220"),
+ "R3": ("1k", "UNI-ROYAL", "0603WAF1001T5E", "C21190", "SMT", "Protects the Pico input (PC ON). JLC Basic. Alt: YAGEO RC0603FR-071KL C22548"),
  "D1": ("1N5819WS", "Guangdong Hottech", "1N5819WS", "C191023", "SMT", "+5VSB to Pico VSYS"),
  "SW1": ("TS-1187A-B-A-B", "XKB Connection", "TS-1187A-B-A-B", "C318884", "SMT", "Learn / manual on-off button"),
  "J1": ("Female socket 1x20 2.54mm", "ZHOURI", "PM2.54-1*20", "C5224030", "Hand solder", "Pico pins 1-20. Alternative: BOOMELE 2.54-1*20P, C50984"),

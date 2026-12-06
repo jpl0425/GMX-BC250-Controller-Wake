@@ -146,7 +146,7 @@ print("pads:", {r: [(pad(f, n).GetNumber(), pxy(f, n)) for n in (1, 2, 3)]
 print("R1", pxy(R1, 1), pxy(R1, 2), "R3", pxy(R3, 1), pxy(R3, 2), "D1", pxy(D1, 1), pxy(D1, 2),
       "SW1", [pxy(SW1, n) for n in (1, 2, 3, 4)])
 
-LCSC = {"Q1": "C82045", "Q2": "C82045", "R1": "C98220", "R2": "C98220", "R3": "C22548",
+LCSC = {"Q1": "C82045", "Q2": "C82045", "R1": "C25804", "R2": "C25804", "R3": "C21190",
         "D1": "C191023", "SW1": "C318884", "J1": "C5224030", "J2": "C5224030"}
 for f in (Q1, Q2, R1, R2, R3, D1, SW1, J1, J2):
     f.SetProperty("LCSC", LCSC[f.GetReference()])

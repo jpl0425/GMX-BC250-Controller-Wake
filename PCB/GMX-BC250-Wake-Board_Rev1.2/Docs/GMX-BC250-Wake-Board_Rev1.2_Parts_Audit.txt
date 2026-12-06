@@ -1,0 +1,48 @@
+GMX BC-250 Wake Board Rev 1.2 - PARTS + ELECTRICAL AUDIT  (2026-12-06)
+=====================================================================
+
+CORRECTIONS MADE IN THIS AUDIT
+  1. R1, R2 (10k) changed to UNI-ROYAL 0603WAF1002T5E, LCSC C25804 (JLCPCB Basic part).
+     R3 (1k) changed to UNI-ROYAL 0603WAF1001T5E, LCSC C21190 (JLCPCB Basic part).
+     Why: the old YAGEO parts showed "out of stock" (C98220) / "not recommended for new
+     designs" (C22548) on LCSC pages and both are JLCPCB Extended parts (extra fee).
+     Same 0603 footprint - official EasyEDA footprints of old and new parts are identical.
+     Board copper is NOT changed. YAGEO parts are listed as alternates in the BOM.
+
+OPEN ITEMS - NOT VERIFIED (need your input before ordering parts)
+  A. SW1 TS-1187A-B-A-B (C318884): the manufacturer datasheet could not be opened
+     (download sites blocked). The footprint is the official LCSC/EasyEDA one (verified),
+     but which pins are joined inside the switch is NOT verified from the datasheet.
+     The board uses diagonal pads 1 and 4. Needed: the datasheet PDF, or a meter check.
+  B. J1/J2 socket ZHOURI PM2.54-1*20 (C5224030): LCSC has no EasyEDA footprint for it and
+     its datasheet could not be opened. The board footprint is the official one for
+     BOOMELE C50984 (same type: 1x20, 2.54 mm, female). C5224030 footprint NOT verified.
+     LCSC lists it as 8.5 mm tall, 1x20, 2.54 mm pitch. Needed: datasheet or a test fit.
+  C. Shell: Pico male-header plastic height (2.5 mm used) and micro-USB height are
+     NOT verified from a datasheet.
+  D. JLCPCB placement (CPL) rotations: can only be checked in JLCPCB's order preview.
+
+VERIFIED
+  Footprints (board pads compared by script to the official LCSC/EasyEDA footprint):
+    Q1, Q2  C82045  SOT-23       MATCH     R1, R2  C25804  0603   MATCH
+    R3      C21190  0603         MATCH     D1      C191023 SOD-323 MATCH
+    SW1     C318884 SMD 5.1x5.1  MATCH     J1, J2  C50984  1x20   MATCH (see B)
+  Pin order:
+    BSS138LT1G (onsemi datasheet): pin 1 Gate, 2 Source, 3 Drain = board.
+    1N5819WS: pin 1 = cathode in the official EasyEDA footprint; silkscreen bar on pin 1.
+  Pico W / Pico 2 W pinout (Arm Keil board guide + Raspberry Pi docs):
+    GND = pins 3,8,13,18,23,28,33,38; VSYS = 39; VBUS = 40; GP2..GP5 = pins 4..7.
+    Rows 17.78 mm apart (datasheet: one 0.1 in wider than a 40-pin DIP), 2.54 mm pitch.
+  Electrical check (script, every net): 24 of 24 passed - see Electrical_Check.txt.
+    No supply net touches GND. VBUS, 3V3, 3V3_EN, RUN, ADC_VREF are not connected.
+  Firmware pins: GP2 power button, GP3 PS_ON, GP4 PC sense, GP5 SW1 = board.
+  DRC: 0 violations, 0 unconnected pads. Cross-check PCB/BOM/JLC BOM/CPL/ibom/drill: all pass.
+  Logo: original art = bottom silkscreen Gerber (seen from bottom) = render.
+
+STOCK / MINIMUM ORDER (LCSC pages, 2026-12-06; LCSC pages disagree, check before buying)
+  BSS138LT1G C82045    min 10   ~53,000-66,000 in stock. DigiKey: 0 in stock (marketplace only)
+  0603WAF1002T5E C25804 min 100  pages show from "out of stock" to 19.9 M
+  0603WAF1001T5E C21190 min 100  pages show from "out of stock" to 15.6 M
+  1N5819WS C191023     min 50   ~534,000
+  TS-1187A-B-A-B C318884 min 20 ~403,600. DigiKey does not carry it.
+  PM2.54-1*20 C5224030 min: not shown   ~1,015

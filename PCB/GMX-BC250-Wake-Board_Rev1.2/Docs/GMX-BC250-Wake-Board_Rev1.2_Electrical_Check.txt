@@ -1,0 +1,40 @@
+NETS:
+  (no net)     H1. H2. H3. H4. J1.1 J1.10 J1.11 J1.12 J1.14 J1.15 J1.16 J1.17 J1.19 J1.2 J1.20 J1.9 J2.1 J2.10 J2.11 J2.12 J2.14 J2.15 J2.16 J2.17 J2.2 J2.20 J2.4 J2.5 J2.6 J2.7 J2.9 SW1.2 SW1.3
+  +5VSB        D1.2 J8.1
+  GND          J1.13 J1.18 J1.3 J1.8 J2.13 J2.18 J2.3 J2.8 J3.1 J7.1 Q1.2 Q2.2 R1.2 R2.2 SW1.1
+  GP2_PWRBTN   J1.4 Q1.1 R1.1
+  GP3_PSON     J1.5 Q2.1 R2.1
+  GP4_SENSE    J1.6 R3.1
+  GP5_SW       J1.7 SW1.4
+  PC_ON        J4.1 R3.2
+  PS_ON        J5.1 Q2.3
+  PWR_BTN      J6.1 Q1.3
+  VSYS         D1.1 J2.19
+
+CHECKS:
+  PASS  Pico pin 3 (GND per pinout) on GND
+  PASS  Pico pin 8 (GND per pinout) on GND
+  PASS  Pico pin 13 (GND per pinout) on GND
+  PASS  Pico pin 18 (GND per pinout) on GND
+  PASS  Pico pin 23 (GND per pinout) on GND
+  PASS  Pico pin 28 (GND per pinout) on GND
+  PASS  Pico pin 33 (GND per pinout) on GND
+  PASS  Pico pin 38 (GND per pinout) on GND
+  PASS  Pico pin 39 VSYS only on VSYS net with D1 cathode
+  PASS  Pico pin 40 VBUS not connected
+  PASS  Pico pin 30 (RUN/ADC_VREF/3V3/3V3_EN) not connected
+  PASS  Pico pin 35 (RUN/ADC_VREF/3V3/3V3_EN) not connected
+  PASS  Pico pin 36 (RUN/ADC_VREF/3V3/3V3_EN) not connected
+  PASS  Pico pin 37 (RUN/ADC_VREF/3V3/3V3_EN) not connected
+  PASS  +5VSB only J8 pad and D1 anode
+  PASS  GP2 (pin 4) -> Q1 gate + R1 only
+  PASS  GP3 (pin 5) -> Q2 gate + R2 only
+  PASS  GP4 (pin 6) -> R3 only
+  PASS  GP5 (pin 7) -> SW1 pad 4 only
+  PASS  PWR_BTN = Q1 drain + J6
+  PASS  PS_ON = Q2 drain + J5
+  PASS  PC_ON = R3 + J4
+  PASS  Q1/Q2 sources, R1/R2 low ends, SW1 pad 1, J3, J7 on GND
+  PASS  No supply net (+5VSB, VSYS) shares any pad with GND
+
+24 passed, 0 failed

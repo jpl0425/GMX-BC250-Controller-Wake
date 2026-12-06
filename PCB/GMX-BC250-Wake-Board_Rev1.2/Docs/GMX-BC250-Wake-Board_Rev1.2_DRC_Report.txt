@@ -1,5 +1,5 @@
 ** Drc report for GMX-BC250-Wake-Board_Rev1.2.kicad_pcb **
-** Created on 2026-12-06 06:19:31 **
+** Created on 2026-12-06 06:31:23 **
 
 ** Found 0 DRC violations **
 
