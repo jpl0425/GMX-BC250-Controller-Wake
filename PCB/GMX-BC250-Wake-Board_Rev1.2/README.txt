@@ -22,11 +22,15 @@ FOLDERS
   Renders   pictures of the board (bare, with parts, with the Pico) and of the shell
   STL       3D-printed shell, print-ready: Base, Button and 4 lids (print one lid)
   STEP      3D-printed shell CAD files
-  Docs      wiring diagrams (Option A, Option B), shell print/assembly guide (PDF),
+  Docs      BUILD GUIDE (PDF, start here: build + install, Option A and Option B),
+            wiring diagrams (Option A, Option B), shell print/assembly guide (PDF),
             parts audit, electrical check, DRC report, cross-check report,
             shell fit-check report, logo orientation check
   Firmware  .uf2 files: PicoW for a Pico W, Pico2W for a Pico 2 W
   Source    KiCad 7 board, footprint libraries, build scripts; Source/shell = shell CadQuery source
+
+BUILD
+  Start with Docs/GMX-BC250-Wake-Board_Rev1.2_Build_Guide.pdf.
 
 PARTS
   Q1, Q2  BSS138LT1G      SOT-23   LCSC C82045
